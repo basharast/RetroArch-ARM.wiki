@@ -4,7 +4,7 @@
 
 
 ## WindowsRT & WOA
-- Inside `Installer (WOA)` there `.bat` file 
+- Inside `Installer (WOA)` there is `.bat` file 
 - This file made to simplify the installation, it will auto install the certificate then will open package installer
 
 ## Other Devices
