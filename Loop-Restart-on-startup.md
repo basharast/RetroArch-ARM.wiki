@@ -7,8 +7,8 @@ The app will attempt to copy some initial data on startup,
 when the folder is not exists it will do that every time.
 
 ## How to solve this issue?
-1- I will fix that in upcoming update
-2- You need quickly to re-select the old folder from `Load Content`->`Browse`
+- I will fix that in upcoming update
+- You need quickly to re-select the old folder from `Load Content`->`Browse`
 
 or
 
