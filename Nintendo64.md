@@ -49,3 +49,8 @@ This will result in some issues with few games
 so you need to activate it manually based on the game 
 
 In some cases/games `Mupen64Plus Next` with `Threaded Render` is faster than `Parallel N64`
+
+## Showcase (HighRes Textures - Lumia 950XL)
+
+https://github.com/user-attachments/assets/69ddce7f-ca76-4c6e-8093-d48b99a5d86e
+
