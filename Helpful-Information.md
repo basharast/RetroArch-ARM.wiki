@@ -19,9 +19,9 @@ and change the System/BIOS folder to somewhere else.
 - You can get cores files and some test roms 
 - From Online Updater:
 
-— Content Downloader (test contents)
+- - Content Downloader (test contents)
 
-— Cores System Files Downloader (stuff for some cores)
+- - Cores System Files Downloader (stuff for some cores)
 
 ## Customization
 - At settings there is section called User Interface
