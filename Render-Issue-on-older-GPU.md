@@ -1,4 +1,4 @@
-On low-end devices it was reported that text appear as blocks and not readable
+On low-end devices (Such as Lumia 820) it was reported that text appear as blocks and not readable
 
 while I'm trying to investigate this issue you can fix it this way:
 
