@@ -48,7 +48,4 @@ To get better performance in Mupen64Plus (1 & 2 cores) I had to disable `FrameBu
 This will result in some issues with few games 
 so you need to activate it manually based on the game 
 
-`GLupeN64` will be named as `Mupen64Plus Next GLES3` (Name fixed in 1.15.1+)
-the upto-date release of Mupen64Plus named as `Mupen64Plus Next` without `GLES3`
-
 In some cases/games `Mupen64Plus Next` with `Threaded Render` is faster than `Parallel N64`
